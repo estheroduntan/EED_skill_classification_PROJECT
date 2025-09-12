@@ -1,0 +1,74 @@
+timestamp,matric_no,date_of_birth,gender,prior_traning,work_preference,skill_interest,physical_ability,target_skill,age,skill_category,target_category,skill_match,department,physical_score,features
+2025-06-22 09:46:34,H/CS/23/1117,1999-11-01,Female,EventPlanner,Out Door,Crafting,4,Crafting,26.0,Craft,Craft,True,Other,4,Female Out Door Crafting 4
+2025-06-22 10:07:10,H/CS/23/1161,2004-03-05,Male,Computer/PhoneRepair,Indoor,Computer,5,SoapMaking,21.0,,Service,False,Other,5,Male Indoor Computer 5
+2025-06-22 10:07:30,H/CS/23/1190,2000-06-02,Female,SoapMaking,Indoor,Tailoring,5,Crafting,25.0,Craft,Craft,False,Other,5,Female Indoor Tailoring 5
+2025-06-22 10:08:22,H/CS/23/1196,2002-03-11,Female,Tailoring,Indoor,SoftwareDevelopment,5,SoftwareDevelopment,23.0,Technology,Technology,True,Other,5,Female Indoor SoftwareDevelopment 5
+2025-06-22 10:32:27,H/CS/23/1069,1997-06-11,Male,SoapMaking,Out Door,Computer,4,SoapMaking,28.0,,Service,False,Other,4,Male Out Door Computer 4
+2025-06-22 10:44:12,H/CS/23/1112,1994-08-20,Male,AluminumFabrication,Out Door,BagMaking,4,BagMaking,31.0,Craft,Craft,True,Other,4,Male Out Door BagMaking 4
+2025-06-22 11:17:27,2420615423,2001-01-01,Female,Hairdressing,Out Door,Hairdressing,2,Hairdressing,24.0,,,True,Other,2,Female Out Door Hairdressing 2
+2025-06-22 11:32:49,H/ST/23/2548,1999-07-31,Female,SoapMaking,Indoor,SoapMaking,2,SoapMaking,26.0,Service,Service,True,Other,2,Female Indoor SoapMaking 2
+2025-06-22 12:15:34,2450615420,2025-06-22,Male,SolarPanelInstallation,Indoor,SolarPanelInstallation,1,SolarPanelInstallation,0.0,,,True,Other,1,Male Indoor SolarPanelInstallation 1
+2025-06-22 12:31:33,H/CS/23/1147,1999-05-03,Female,SoapMaking,Indoor,BagMaking,4,BagMaking,26.0,Craft,Craft,True,Other,4,Female Indoor BagMaking 4
+2025-06-22 12:36:17,HCS190718,2025-06-20,Male,Welding,Indoor,Tailoring,2,Tailoring,0.0,Craft,Craft,True,Other,2,Male Indoor Tailoring 2
+2025-06-22 13:09:16,H/CS/23/1125,1995-03-12,Male,BlockMaking(Concrete/Masonry),Indoor,BlockMaking,2,Tailoring,30.0,,Craft,False,Other,2,Male Indoor BlockMaking 2
+2025-06-22 13:35:23,HCE231840,1998-05-23,Male,Barbing,Indoor,Barbing,1,Barbing,27.0,,,True,Other,1,Male Indoor Barbing 1
+2025-06-22 14:17:02,H/CS/23/1135,2003-12-30,Female,Catering,Indoor,Catering,1,Catering,22.0,Service,Service,True,Other,1,Female Indoor Catering 1
+2025-06-22 14:54:12,H/SG/23/0521,,Female,Catering,Indoor,BagMaking,3,BagMaking,,Craft,Craft,True,Other,3,Female Indoor BagMaking 3
+2025-06-22 14:54:23,H/URP/23/0220,2002-11-02,Female,BagMaking(Leather/Fabric),Indoor,BagMaking,3,BagMaking,23.0,Craft,Craft,True,Other,3,Female Indoor BagMaking 3
+2025-06-22 15:11:37,N/CTE/23/3146,2004-09-25,Male,Computer/PhoneRepair,Indoor,Computer,5,ComputerRepair,21.0,,Technology,False,Other,5,Male Indoor Computer 5
+2025-06-22 15:16:18,H/MKT/23/334,1999-08-10,Female,Cosmetology,Indoor,SoapMaking,2,SoapMaking,26.0,Service,Service,True,Other,2,Female Indoor SoapMaking 2
+2025-06-22 15:20:45,H/23/CS/1148,1999-05-17,Male,WebDesign,Indoor,Catering,5,WebDevelopment,26.0,Service,Technology,False,Other,5,Male Indoor Catering 5
+2025-06-22 16:52:34,H/MCE/23/0003,2000-05-10,Male,EmbeddedSystems,Indoor,SoftwareProgramming,1,WebDevelopment,25.0,,Technology,False,Other,1,Male Indoor SoftwareProgramming 1
+2025-06-22 17:03:30,H/TMT/23/0010,1997-02-07,Male,Cinematography,Indoor,FilmProduction,1,Entertainment,28.0,Technology,,False,Other,1,Male Indoor FilmProduction 1
+2025-06-22 17:15:39,H/CS/23/1176,2002-06-27,Female,BagMaking(Leather/Fabric),Out Door,BagMaking,5,BagMaking,23.0,Craft,Craft,True,Other,5,Female Out Door BagMaking 5
+2025-06-22 17:50:17,ENG2010799,2001-04-16,Male,Catering,Indoor,Computer,3,WebDevelopment,24.0,,Technology,False,Other,3,Male Indoor Computer 3
+2025-06-22 18:03:57,H/CS/231078,2001-10-25,Male,Solar/Cctv,Out Door,Solar/Cctv,5,Solar,24.0,,,False,Other,5,Male Out Door Solar/Cctv 5
+2025-06-22 18:18:57,2430741523,1992-11-07,Male,Welding,Out Door,AluminumFabrication,4,AluminumFabrication,33.0,Craft,Craft,True,Other,4,Male Out Door AluminumFabrication 4
+2025-06-22 18:56:21,H/CS/23/1186,2023-12-23,Male,Computer/PhoneRepair,Out Door,Computer,1,WebDevelopment,2.0,,Technology,False,Other,1,Male Out Door Computer 1
+2025-06-22 18:57:49,N/AT/23/0379,2003-10-23,Male,Computer/PhoneRepair,Out Door,Computer,1,WebDevelopment,22.0,,Technology,False,Other,1,Male Out Door Computer 1
+2025-06-22 19:51:50,2420615310,2007-06-06,Female,𝑪𝒐𝒔𝒕𝒆𝒎𝒆𝒍𝒐𝒈𝒚,Out Door,Crafting,3,Crafting,18.0,Craft,Craft,True,Other,3,Female Out Door Crafting 3
+2025-06-22 20:01:42,2460141232,2005-04-27,Male,Welding,Indoor,SolarPanelInstallation,3,SolarPanelInstallation,20.0,,,True,Other,3,Male Indoor SolarPanelInstallation 3
+2025-06-22 20:02:47,2460141244,2002-11-12,Male,Computer/PhoneRepair,Indoor,Computer,5,WebDevelopment,23.0,,Technology,False,Other,5,Male Indoor Computer 5
+2025-06-22 20:08:42,H/AR/23/0465,1997-09-09,Male,Tailoring,Indoor,Tailoring,5,Tailoring,28.0,Craft,Craft,True,Other,5,Male Indoor Tailoring 5
+2025-06-22 20:11:54,PN/CS/23/1722,2003-06-04,Male,Computer/PhoneRepair,Out Door,Computer,1,ComputerRepair,22.0,,Technology,False,Other,1,Male Out Door Computer 1
+2025-06-22 20:28:40,H/CS/23/1195,2000-06-22,Male,SolarPanelInstallation,Indoor,SolarPanelInstallation,4,SolarPanelInstallation,25.0,,,True,Other,4,Male Indoor SolarPanelInstallation 4
+2025-06-22 20:32:24,H/AR/23/0454,2000-09-11,Male,Computer/PhoneRepair,Indoor,Computer,4,ComputerRepair,25.0,,Technology,False,Other,4,Male Indoor Computer 4
+2025-06-22 20:43:40,H/AR/23/0468,2000-09-10,Male,Crafting(Wood/Bamboo/Art),Indoor,Computer,2,WebDevelopment,25.0,,Technology,False,Other,2,Male Indoor Computer 2
+2025-06-22 20:44:15,H/URP/23/0233,1999-04-21,Male,Computer/PhoneRepair,Indoor,Computer,3,ComputerRepair,26.0,,Technology,False,Other,3,Male Indoor Computer 3
+2025-06-22 20:47:02,H/AR/23/0449,2005-04-17,Male,Computer/PhoneRepair,Indoor,Computer,5,WebDevelopment,20.0,,Technology,False,Other,5,Male Indoor Computer 5
+2025-06-22 21:02:52,H/AR/23/0450,2009-06-22,Male,Barbing,Indoor,AluminumFabrication,3,Tailoring,16.0,Craft,Craft,False,Other,3,Male Indoor AluminumFabrication 3
+2025-06-22 21:27:42,2450811172,2004-05-06,Female,TieAndDye,Out Door,TieAndDye,5,TieAndDye,21.0,Creative,Creative,True,Other,5,Female Out Door TieAndDye 5
+2025-06-22 22:05:29,2430683776,2007-07-14,Male,SoapMaking,Out Door,SolarPanelInstallation,4,SolarPanelInstallation,18.0,,,True,Other,4,Male Out Door SolarPanelInstallation 4
+2025-06-22 22:07:58,N/RE/23/0005,2005-05-31,Male,VenueDecoration,Indoor,SolarPanelInstallation,5,SolarPanelInstallation,20.0,,,True,Other,5,Male Indoor SolarPanelInstallation 5
+2025-06-22 22:08:13,H/CS22/1152,2005-09-01,Male,WebDesign,Indoor,Computer,5,WebDevelopment,20.0,,Technology,False,Other,5,Male Indoor Computer 5
+2025-06-22 23:19:24,PN/CE/23/0466,2005-07-23,Male,PoultryFarming,Indoor,PoultryFarming,1,WebDevelopment,20.0,Agriculture,Technology,False,Other,1,Male Indoor PoultryFarming 1
+2025-06-22 23:44:08,H/CS/23/1181,2000-06-24,Male,SoapMaking,Indoor,SoapMaking,1,WebDevelopment,25.0,Service,Technology,False,Other,1,Male Indoor SoapMaking 1
+2025-06-23 00:50:18,H/CS/23/1187,1996-12-27,Female,Computer/PhoneRepair,Out Door,Computer,3,ComputerRepair,29.0,,Technology,False,Other,3,Female Out Door Computer 3
+2025-06-23 05:21:47,2460123456,1980-10-01,Male,Computer/PhoneRepair,Out Door,Computer,1,ComputerRepair,45.0,,Technology,False,Other,1,Male Out Door Computer 1
+2025-06-23 06:05:10,PN/PAD/21/1620,1998-09-23,Male,Cathering,Out Door,Cathering,5,Catering,27.0,,Service,False,Other,5,Male Out Door Cathering 5
+2025-06-23 06:51:17,H/CS/22/0973,1998-05-11,Male,Computer/PhoneRepair,Indoor,Computer,4,WebDevelopment,27.0,,Technology,False,Other,4,Male Indoor Computer 4
+2025-06-23 07:31:17,2450843573,2004-03-06,Male,Computer/PhoneRepair,Indoor,SolarPanelInstallation,3,SolarPanelInstallation,21.0,,,True,Other,3,Male Indoor SolarPanelInstallation 3
+2025-06-23 07:39:48,H/URP/23/0213,2025-05-22,Male,BagMaking(Leather/Fabric),Indoor,BagMaking,4,BagMaking,0.0,Craft,Craft,True,Other,4,Male Indoor BagMaking 4
+2025-06-23 07:53:23,H/CS/23/1169,2025-10-02,Female,Catering,Out Door,Computer,5,Catering,0.0,,Service,False,Other,5,Female Out Door Computer 5
+2025-06-23 08:02:43,H/CS/23/1171,1998-05-27,Female,Hairdressing,Out Door,Hairdressing,1,Hairdressing,27.0,,,True,Other,1,Female Out Door Hairdressing 1
+2025-06-23 09:03:52,2440140482,1995-08-14,Male,ShoeMaking,Indoor,ShoeMaking,4,BagMaking,30.0,Craft,Craft,False,Other,4,Male Indoor ShoeMaking 4
+2025-06-23 09:11:38,24346,1995-10-23,Male,Tailoring,Indoor,Tailoring,1,Tailoring,30.0,Craft,Craft,True,Other,1,Male Indoor Tailoring 1
+2025-06-23 12:08:31,CPE/24/9917,2005-08-08,Male,Computer/PhoneRepair,Indoor,Computer,1,ComputerRepair,20.0,,Technology,False,Computer Engineering,1,Male Indoor Computer 1
+2025-06-23 12:24:17,H/CTE/22)0747,1998-09-25,Male,Computer/PhoneRepair,Out Door,Computer,5,ComputerRepair,27.0,,Technology,False,Other,5,Male Out Door Computer 5
+2025-06-23 13:22:36,N/CTE/23/3139,2006-08-07,Female,Tailoring,Indoor,Tailoring,1,Tailoring,19.0,Craft,Craft,True,Other,1,Female Indoor Tailoring 1
+2025-06-23 16:56:11,N/CTE/23/3115,2006-04-26,Male,Gaming/PcBuilding,Indoor,Gaming/PcBuilding,1,Gaming,19.0,,Technology,False,Other,1,Male Indoor Gaming/PcBuilding 1
+2025-06-23 17:00:19,N/CTE/23/3062,2006-03-27,Male,SolarPanelInstallation,Indoor,Computer,5,ComputerRepair,19.0,,Technology,False,Other,5,Male Indoor Computer 5
+2025-06-23 17:20:57,N/CTE/23/3101,2004-06-04,Male,Computer/PhoneRepair,Indoor,Tailoring,4,WebDevelopment,21.0,Craft,Technology,False,Other,4,Male Indoor Tailoring 4
+2025-06-23 22:25:23,2460340485,2000-09-12,Female,EventDecorations,Out Door,BagMaking,1,BagMaking,25.0,Craft,Craft,True,Other,1,Female Out Door BagMaking 1
+2025-06-23 22:41:38,N/OTM/23/5207,2001-02-19,Female,Tailoring,Out Door,Tailoring,5,Tailoring,24.0,Craft,Craft,True,Other,5,Female Out Door Tailoring 5
+2025-06-24 01:19:01,H/CS/22/1039,1995-05-30,Male,Computer/PhoneRepair,Out Door,SolarPanelInstallation,1,WebDevelopment,30.0,,Technology,False,Other,1,Male Out Door SolarPanelInstallation 1
+2025-06-24 07:09:35,N/MC/23/0626,2000-04-06,Female,Tailoring,Indoor,BagMaking,1,Welding,25.0,Craft,Craft,False,Other,1,Female Indoor BagMaking 1
+2025-06-25 05:35:26,H/CE/23/1805,1995-09-13,Male,WebsiteDesign,Indoor,Computer,4,WebDevelopment,30.0,,Technology,False,Other,4,Male Indoor Computer 4
+2025-06-25 06:08:43,OD/AA/2346,1996-07-14,Male,SolarPanelInstallation,Indoor,SolarPanelInstallation,4,SolarPanelInstallation,29.0,,,True,Other,4,Male Indoor SolarPanelInstallation 4
+2025-06-25 15:27:37,HC/CS/23/1195,2002-06-25,Male,BagMaking(Leather/Fabric),Out Door,Crafting,4,AluminumFabrication,23.0,Craft,Craft,False,Other,4,Male Out Door Crafting 4
+2025-06-27 07:29:19,H/CS/23/1155,2003-10-30,Female,Cosmetology,Out Door,Cosmetology,5,Cosmetology,22.0,Service,Service,True,Other,5,Female Out Door Cosmetology 5
+2025-06-27 07:44:28,H/CS/23/1148,1998-05-17,Male,WebDesign,Out Door,Computer,5,WebDevelopment,27.0,,Technology,False,Other,5,Male Out Door Computer 5
+2025-06-27 07:46:57,H/CS/23/1084,1997-12-07,Male,Computer/PhoneRepair,Out Door,Computer,5,ComputerRepair,28.0,,Technology,False,Other,5,Male Out Door Computer 5
+2025-06-27 08:06:43,H/CS/23/1100,2000-04-19,Male,BlockMaking(Concrete/Masonry),Indoor,Computer,5,WebDevelopment,25.0,,Technology,False,Other,5,Male Indoor Computer 5
+2025-06-28 10:53:40,H/CS/23/1095,1998-08-01,Male,Tailoring,Indoor,Computer,4,WebDevelopment,27.0,,Technology,False,Other,4,Male Indoor Computer 4
+2025-07-01 07:18:37,2430140151,2001-08-31,Male,Computer/PhoneRepair,Out Door,Computer,5,ComputerRepair,24.0,,Technology,False,Other,5,Male Out Door Computer 5

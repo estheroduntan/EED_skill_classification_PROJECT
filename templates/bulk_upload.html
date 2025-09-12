@@ -1,0 +1,28 @@
+{% extends "base.html" %} {% block content %}
+<section class="upload-section">
+  <h2>Bulk Upload Students</h2>
+
+  <div class="instructions">
+    <h3>Instructions:</h3>
+    <p>Upload a CSV file with the following columns:</p>
+    <ul>
+      <li>matric_no</li>
+      <li>gender</li>
+      <li>prior_traning</li>
+      <li>work_preference</li>
+      <li>skill_interest</li>
+      <li>physical_ability</li>
+      <li>age</li>
+    </ul>
+  </div>
+
+  <form method="POST" enctype="multipart/form-data">
+    <div class="form-group">
+      <label for="file">Select CSV File:</label>
+      <input type="file" id="file" name="file" accept=".csv" required />
+    </div>
+
+    <button type="submit" class="btn">Upload and Process</button>
+  </form>
+</section>
+{% endblock %}

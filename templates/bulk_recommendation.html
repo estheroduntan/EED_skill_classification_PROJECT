@@ -1,0 +1,47 @@
+{% extends "base.html" %} {% block content %}
+<section class="bulk-recommendation">
+  <h2>Bulk Skill Recommendations</h2>
+
+  <form method="POST" enctype="multipart/form-data">
+    <div class="form-group">
+      <label for="file">Upload CSV File:</label>
+      <input type="file" id="file" name="file" accept=".csv" required />
+      <small
+        >CSV file should contain columns: gender, prior_traning,
+        work_preference, skill_interest, physical_ability, age</small
+      >
+    </div>
+
+    <button type="submit" class="btn">Process File</button>
+  </form>
+
+  {% if recommendations %}
+  <div class="results-summary">
+    <h3>Processed {{ recommendations|length }} records</h3>
+    <a href="{{ url_for('download_file', filename=result_file) }}" class="btn"
+      >Download Results</a
+    >
+  </div>
+
+  <div class="sample-recommendations">
+    <h4>Sample Recommendations:</h4>
+    {% for rec in recommendations[:3] %} {# Show first 3 as sample #}
+    <div class="recommendation-item">
+      <p>
+        <strong>Student:</strong> {{ rec.profile.gender }}, {{ rec.profile.age
+        }} years
+      </p>
+      <p>
+        <strong>Top Skill:</strong> {{ rec.recommendation.top_recommendation }}
+      </p>
+      <p>
+        <strong>Alternatives:</strong>
+        {% for alt in rec.recommendation.alternative_recommendations %} {{
+        alt.skill }} ({{ alt.probability }}), {% endfor %}
+      </p>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

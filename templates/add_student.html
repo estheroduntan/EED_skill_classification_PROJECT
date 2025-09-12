@@ -1,0 +1,114 @@
+{% extends "base.html" %} {% block content %}
+<section class="form-section">
+  <h2>Add New Student</h2>
+
+  <form method="POST">
+    <div class="form-group">
+      <label for="matric_no">Matric Number:</label>
+      <input type="text" id="matric_no" name="matric_no" required />
+    </div>
+
+    <div class="form-group">
+      <label for="gender">Gender:</label>
+      <select id="gender" name="gender" required>
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="prior_traning">Prior Training:</label>
+      <select id="prior_traning" name="prior_traning" required>
+        <option value="">Select Prior Training</option>
+        <option value="Welding">Welding</option>
+        <option value="Tailoring">Tailoring</option>
+        <option value="Aluminum Fabrication">Aluminum Fabrication</option>
+        <option value="Block Making (Concrete/Masonry)">
+          Block Making (Concrete/Masonry)
+        </option>
+        <option value="Bag Making (Leather/Fabric)">
+          Bag Making (Leather/Fabric)
+        </option>
+        <option value="Crafting (Wood/Bamboo/Art)">
+          Crafting (Wood/Bamboo/Art)
+        </option>
+        <option value="Soap Making">Soap Making</option>
+        <option value="Computer/Phone Repair">Computer/Phone Repair</option>
+        <option value="Solar Panel Installation">
+          Solar Panel Installation
+        </option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="work_preference">Work Preference:</label>
+      <select id="work_preference" name="work_preference" required>
+        <option value="">Select Preference</option>
+        <option value="Indoor">Indoor</option>
+        <option value="Out Door">Out Door</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="skill_interest">Skill Interest:</label>
+      <select id="skill_interest" name="skill_interest" required>
+        <option value="">Select Skill Interest</option>
+        <option value="Welding">Welding</option>
+        <option value="Tailoring">Tailoring</option>
+        <option value="Aluminum Fabrication">Aluminum Fabrication</option>
+        <option value="Block Making">Block Making</option>
+        <option value="Bag Making">Bag Making</option>
+        <option value="Crafting">Crafting</option>
+        <option value="Soap Making">Soap Making</option>
+        <option value="Computer">Computer</option>
+        <option value="Solar Panel Installation">
+          Solar Panel Installation
+        </option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="physical_ability">Physical Ability (1-5):</label>
+      <input
+        type="number"
+        id="physical_ability"
+        name="physical_ability"
+        min="1"
+        max="5"
+        required
+      />
+    </div>
+
+    <div class="form-group">
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" required />
+    </div>
+
+    <button type="submit" class="btn">Generate Recommendation</button>
+  </form>
+
+  {% if recommendation %}
+  <div class="results">
+    <h3>Recommendation Results</h3>
+    <p><strong>Matric No:</strong> {{ matric_no }}</p>
+    <p>
+      <strong>Recommended Skill:</strong> {{ recommendation.top_recommendation
+      }}
+    </p>
+    <p>
+      <strong>Confidence:</strong> {{
+      recommendation.alternative_recommendations[0].probability }}
+    </p>
+
+    <h4>Alternative Recommendations:</h4>
+    <ul>
+      {% for alt in recommendation.alternative_recommendations[1:] %}
+      <li>{{ alt.skill }} ({{ alt.probability }})</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

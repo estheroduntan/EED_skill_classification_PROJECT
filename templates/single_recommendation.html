@@ -1,0 +1,98 @@
+{% extends "base.html" %} {% block content %}
+<section class="single-recommendation">
+  <h2>Single Student Skill Recommendation</h2>
+
+  <form method="POST">
+    <div class="form-group">
+      <label for="gender">Gender:</label>
+      <select id="gender" name="gender" required>
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="prior_traning">Prior Training:</label>
+      <input
+        type="text"
+        id="prior_traning"
+        name="prior_traning"
+        required
+        placeholder="e.g., Computer/PhoneRepair, Tailoring"
+      />
+    </div>
+
+    <div class="form-group">
+      <label for="work_preference">Work Preference:</label>
+      <select id="work_preference" name="work_preference" required>
+        <option value="">Select Preference</option>
+        <option value="Indoor">Indoor</option>
+        <option value="Out Door">Out Door</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="skill_interest">Skill Interest:</label>
+      <input
+        type="text"
+        id="skill_interest"
+        name="skill_interest"
+        required
+        placeholder="e.g., Computer, Crafting"
+      />
+    </div>
+
+    <div class="form-group">
+      <label for="physical_ability">Physical Ability (1-5):</label>
+      <input
+        type="number"
+        id="physical_ability"
+        name="physical_ability"
+        min="1"
+        max="5"
+        required
+      />
+    </div>
+
+    <div class="form-group">
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" required />
+    </div>
+
+    <button type="submit" class="btn">Get Recommendation</button>
+  </form>
+
+  {% if recommendation %}
+  <div class="recommendation-result">
+    <h3>Recommendation Results</h3>
+    <div class="profile-summary">
+      <h4>Student Profile:</h4>
+      <p><strong>Gender:</strong> {{ user_profile.gender }}</p>
+      <p><strong>Prior Training:</strong> {{ user_profile.prior_traning }}</p>
+      <p>
+        <strong>Work Preference:</strong> {{ user_profile.work_preference }}
+      </p>
+      <p><strong>Skill Interest:</strong> {{ user_profile.skill_interest }}</p>
+      <p>
+        <strong>Physical Ability:</strong> {{ user_profile.physical_ability }}
+      </p>
+      <p><strong>Age:</strong> {{ user_profile.age }}</p>
+    </div>
+
+    <div class="recommendation">
+      <h4>Top Recommended Skill:</h4>
+      <p class="top-skill">{{ recommendation.top_recommendation }}</p>
+
+      <h4>Alternative Recommendations:</h4>
+      <ul class="alternative-skills">
+        {% for alt in recommendation.alternative_recommendations %}
+        <li>{{ alt.skill }} (confidence: {{ alt.probability }})</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,34 @@
+{% extends "base.html" %} {% block content %}
+<section class="hero">
+  <h2>Welcome to the Skill Recommendation System</h2>
+  <p>
+    This system helps recommend suitable skills for students based on their
+    profile information.
+  </p>
+
+  <div class="actions">
+    <a href="{{ url_for('add_student') }}" class="btn">Add Student</a>
+    <!-- <a href="{{ url_for('add_student') }}" class="btn"
+      >Upload CSV for Bulk Recommendations</a
+    > -->
+    <a href="{{ url_for('view_data') }}" class="btn">View All Data</a>
+  </div>
+</section>
+
+<section class="features">
+  <div class="feature">
+    <h3>Personalized Recommendations</h3>
+    <p>Get tailored skill recommendations for individual students.</p>
+  </div>
+  <div class="feature">
+    <h3>Bulk Processing</h3>
+    <p>
+      Upload a CSV file to get recommendations for multiple students at once.
+    </p>
+  </div>
+  <div class="feature">
+    <h3>Data Management</h3>
+    <p>View and manage all student data and recommendations.</p>
+  </div>
+</section>
+{% endblock %}

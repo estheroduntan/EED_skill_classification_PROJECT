@@ -1,0 +1,42 @@
+{% extends "base.html" %} {% block content %}
+<section class="data-section">
+  <h2>Student Records</h2>
+
+  <div class="actions">
+    <a href="{{ url_for('add_student') }}" class="btn">Add New Student</a>
+    <!-- <a href="{{ url_for('bulk_upload') }}" class="btn">Bulk Upload</a> -->
+  </div>
+  <div class="data-table-container">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Timestamp</th>
+          <th>Matric No</th>
+          <th>Gender</th>
+          <th>Work Preference</th>
+          <th>Skill Interest</th>
+          <th>Physical Ability</th>
+          <th>Age</th>
+          <th>Recommended Skill</th>
+          <th>Confidence</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for record in records %}
+        <tr>
+          <td>{{ record.timestamp }}</td>
+          <td>{{ record.matric_no }}</td>
+          <td>{{ record.gender }}</td>
+          <td>{{ record.work_preference }}</td>
+          <td>{{ record.skill_interest }}</td>
+          <td>{{ record.physical_ability }}</td>
+          <td>{{ record.age }}</td>
+          <td>{{ record.recommended_skill }}</td>
+          <td>{{ record.recommendation_confidence }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
